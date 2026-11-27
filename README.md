@@ -9,10 +9,10 @@ AI-driven creative production, print & packaging, and automation.
 - **AI agents and skills**: model-agnostic agent skills and plugins for Claude Code, Codex and other agents.
 - **Automation**: n8n workflow libraries for publishing and production.
 
-## Open-source projects I follow (forks)
+## Open-source projects I follow
 
 | Area | Repositories |
 |---|---|
-| Video production | [OpenMontage](https://github.com/tarek907/OpenMontage) · [OpenDirector](https://github.com/tarek907/OpenDirector) · [MoneyPrinterTurbo](https://github.com/tarek907/MoneyPrinterTurbo) · [printfilm](https://github.com/tarek907/printfilm) · [rea-video](https://github.com/tarek907/rea-video) · [remotion-templates](https://github.com/tarek907/remotion-templates) |
-| AI and agents | [skills](https://github.com/tarek907/skills) · [delegate-skills](https://github.com/tarek907/delegate-skills) · [awesome-gemini-omni-1.2-flash-API-guide-and-prompt](https://github.com/tarek907/awesome-gemini-omni-1.2-flash-API-guide-and-prompt) |
-| Tools | [scrcpy](https://github.com/tarek907/scrcpy) |
+| Video production | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [OpenDirector](https://github.com/ThinkFlowLab/OpenDirector) · [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) · [printfilm](https://github.com/yi1108/printfilm) · [rea-video](https://github.com/JuneYaooo/rea-video) · [remotion-templates](https://github.com/reactvideoeditor/remotion-templates) |
+| AI and agents | [skills](https://github.com/anthropics/skills) · [delegate-skills](https://github.com/amElnagdy/delegate-skills) · [awesome-gemini-omni-1.2-flash-API-guide-and-prompt](https://github.com/Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt) |
+| Tools | [scrcpy](https://github.com/Genymobile/scrcpy) |
